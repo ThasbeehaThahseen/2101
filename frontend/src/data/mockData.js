@@ -145,7 +145,7 @@ export const categories = {
     { id: 'western', name: 'Western Wears', description: 'Tops, Frocks, Midi, Maxi' },
     { id: 'bottomwear', name: 'Bottom Wear', description: 'Pants, Patiala, Leggings, Palazzo' },
     { id: 'casual', name: 'Casual Wears', description: 'Daily wear, Co-ord sets, Nightwear' },
-    { id: 'innerwear', name: 'Inner Wears', description: 'Slips, Bras, Blouse bits' }
+    { id: 'inner-wears', name: 'Inner Wears', description: 'Slips, Bras, Blouse bits' }
   ],
   kids: [
     { id: 'traditional', name: 'Traditional', icon: 'BookOpen' },
