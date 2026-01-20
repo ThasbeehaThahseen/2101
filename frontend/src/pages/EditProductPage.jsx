@@ -66,6 +66,9 @@ export const EditProductPage = () => {
   const { productId } = useParams();
   const { isAuthenticated, loading, token } = useAuth();
   const { toast } = useToast();
+  
+  // Derive section from formData.category
+  const section = formData?.category || '';
 
   const [currentStep, setCurrentStep] = useState(0);
   const [loadingProduct, setLoadingProduct] = useState(true);
