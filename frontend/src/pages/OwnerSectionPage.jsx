@@ -34,9 +34,9 @@ export const OwnerSectionPage = () => {
       women: [
         { id: 'traditional', name: 'Traditional' },
         { id: 'ethnic', name: 'Ethnic' },
-        { id: 'western-wears', name: 'Western Wears' },
-        { id: 'bottom-wears', name: 'Bottom Wears' },
-        { id: 'casual-wears', name: 'Casual Wears' },
+        { id: 'western', name: 'Western Wears' },
+        { id: 'bottomwear', name: 'Bottom Wears' },
+        { id: 'casual', name: 'Casual Wears' },
         { id: 'inner-wears', name: 'Inner Wears' }
       ],
       kids: [
